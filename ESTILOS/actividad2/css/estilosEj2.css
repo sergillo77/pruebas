@@ -3,52 +3,79 @@
 	padding: 0;
 	margin: 0;
 }
-
 .caja1{
-	margin: 2%;
-	padding: 20px;
+	margin:2%;
+	padding: 30px;
 	width: 40%;
 	text-align: justify;
-	background-color: yellow;
-	border: 10px solid #e7a219;
+	background-color: #ffff61;
+	border: 10px solid orange;
 }
-
-.caja2{
-	margin: 2%;
-	padding: 20px;
-	width: 40%;
+.caja12{
+	margin:2%;
+	padding: 2px;
+	width: 100%;
 	text-align: justify;
-	background-color: yellow;
-	border: 10px;
-	border: 3px dashed black;
-	border-radius: 10px 50px;
-	box-shadow: 5px 9px 3px grey;
-	float:left;
-}
-
-.caja3{
 	background-color: white;
-	color: blue;
+	border: 2px solid blue;
 }
-
-.caja7{
+.caja2{
+	margin:2%;
+	padding: 30px;
 	width: 40%;
-	margin: 2%;
+	text-align: justify;
+	background-color: #ffff61;
+	border: 4px dashed black;
+	shadow: 5px 9px 3px gray;
+	border-bottom-left-radius: 50px;
+	border-top-right-radius: 50px;
+}
+.blanco{
+	color: blue;
+	background-color: white;
+}
+.caja3{
+	margin:2%;
+	padding: 30px;
+	width: 40%;
 	float: right;
 	position: absolute;
-	top: 0;
+	top:0;
 	right: 0;
+	text-align: justify
 }
-
-pre {
-	background-color: white;
-	border: blue 2px solid;
-
-
+.caja31{
+	margin:2%;
+	padding: 5px;
+	width: 100%;
+	border: 10px solid transparent;
+	border-image-source: url("../img/bola-100.png");
+	text-align: justify;
 }
-
- #imgbolas {
-  border: 10px solid transparent; /* Required for border-image */
-  padding: 15px;
-  border-image: url(/home/sergio/web/ESTILOS/actividad2/img/bola-100.png) ;
+.caja32{
+	margin:2%;
+	padding: 5px;
+	width: 100%;
+	border: 10px solid transparent;
+	border-image-source: url("../img/pastilla.png");
+	border-image-slice: 25;
+	text-align: justify;
+}
+.caja33{
+	margin:2%;
+	padding: 5px;
+	width: 100%;
+	border: 10px solid transparent;
+	border-image-source: url("../img/ventana.png");
+	border-image-slice: 10;
+	text-align: justify;
+}
+.caja34{
+	margin:2%;
+	padding: 5px;
+	width: 100%;
+	border: 10px solid transparent;
+	border-image-source: url("../img/hormigas.png");
+	border-image-slice: 35;
+	text-align: justify;
 }
