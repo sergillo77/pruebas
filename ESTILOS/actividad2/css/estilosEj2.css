@@ -1,81 +1,104 @@
+/* SELECTOR UNIVERSAL (*): Aplica estas reglas a TODOS los elementos de la página */
 *{
-	box-sizing: border-box;
-	padding: 0;
-	margin: 0;
+	box-sizing: border-box; /* Hace que el padding y el borde se incluyan dentro del ancho/alto total (width/height) */
+	padding: 0; /* Quita el relleno interior por defecto de los navegadores */
+	margin: 0; /* Quita los márgenes exteriores por defecto de los navegadores */
 }
+
+/* CLASE .caja1 */
 .caja1{
-	margin:2%;
-	padding: 30px;
-	width: 40%;
-	text-align: justify;
-	background-color: #ffff61;
-	border: 10px solid orange;
+	margin: 2%; /* Margen exterior del 2% por los cuatro lados */
+	padding: 30px; /* Espacio interior (relleno) de 30px entre el texto y el borde */
+	width: 50%; /* La caja ocupa la mitad (50%) del ancho de su contenedor */
+	text-align: justify; /* Alinea el texto de forma justificada (recto a izquierda y derecha) */
+	background-color: #ffff61; /* Color de fondo amarillo claro en formato hexadecimal */
+	border: 10px solid orange; /* Borde de 10px de grosor, línea continua (solid) y color naranja */
 }
+
+/* CLASE .caja12 */
 .caja12{
-	margin:2%;
-	padding: 2px;
-	width: 100%;
-	text-align: justify;
-	background-color: white;
-	border: 2px solid blue;
+	margin: 2%; /* Margen exterior del 2% */
+	padding: 2px; /* Relleno interior muy pequeño de 2px */
+	width: 100%; /* Ocupa todo el ancho disponible (100%) de la caja donde esté metida */
+	text-align: justify; /* Texto justificado */
+	background-color: white; /* Fondo blanco */
+	border: 2px solid blue; /* Borde de 2px, continuo y azul */
 }
+
+/* CLASE .caja2 */
 .caja2{
-	margin:2%;
-	padding: 30px;
-	width: 40%;
-	text-align: justify;
-	background-color: #ffff61;
-	border: 4px dashed black;
-	shadow: 5px 9px 3px gray;
-	border-bottom-left-radius: 50px;
-	border-top-right-radius: 50px;
+	margin: 2%; /* Margen exterior del 2% */
+	padding: 30px; /* Relleno interior de 30px */
+	width: 50%; /* Ancho del 50% */
+	text-align: justify; /* Texto justificado */
+	background-color: #ffff61; /* Fondo amarillo claro */
+	border: 4px dashed black; /* Borde de 4px con línea discontinua (guiones: dashed) de color negro */
+	
+	/* ¡OJO! Esta línea está mal escrita en tu código: la propiedad correcta es "box-shadow", no "shadow" */
+	shadow: 5px 9px 3px gray; /* Sombra: 5px derecha, 9px abajo, 3px desenfoque, color gris */
+	
+	border-bottom-left-radius: 50px; /* Redondea la esquina INFERIOR IZQUIERDA con un radio de 50px */
+	border-top-right-radius: 50px; /* Redondea la esquina SUPERIOR DERECHA con un radio de 50px */
 }
+
+/* CLASE .blanco (Clase auxiliar para textos o etiquetas internas como <span>) */
 .blanco{
-	color: blue;
-	background-color: white;
+	color: blue; /* Cambia el color de la letra a azul */
+	background-color: white; /* Pone el fondo detrás del texto de color blanco */
 }
+
+/* CLASE .caja3 */
 .caja3{
-	margin:2%;
-	padding: 30px;
-	width: 40%;
-	float: right;
-	position: absolute;
-	top:0;
-	right: 0;
-	text-align: justify
+	margin: 2%; /* Margen exterior del 2% */
+	padding: 30px; /* Relleno interior de 30px */
+	width: 40%; /* Ancho del 40% */
+	
+	/* ¡OJO! Si usas "position: absolute", el navegador ignora "float: right". Solo hace caso al position */
+	float: right; /* Intenta flotar la caja a la derecha */
+	position: absolute; /* Saca la caja del flujo normal y la coloca en una posición exacta */
+	top: 0; /* La pega arriba del todo (distancia 0 desde el borde superior) */
+	right: 0; /* La pega a la derecha del todo (distancia 0 desde el borde derecho) */
+	text-align: justify; /* Texto justificado (faltaba el punto y coma al final) */
 }
+
+/* CLASE .caja31 (Ejemplo básico de borde con imagen) */
 .caja31{
-	margin:2%;
-	padding: 5px;
-	width: 100%;
-	border: 10px solid transparent;
-	border-image-source: url("../img/bola-100.png");
-	text-align: justify;
+	margin: 2%; /* Margen exterior del 2% */
+	padding: 5px; /* Relleno interior de 5px */
+	width: 100%; /* Ancho del 100% */
+	border: 10px solid transparent; /* Necesario reservar un espacio de borde (10px) para que se vea la imagen */
+	border-image-source: url("../img/bola-100.png"); /* Ruta de la imagen que se usará como borde */
+	text-align: justify; /* Texto justificado */
 }
+
+/* CLASE .caja32 (Borde con imagen recortada/troceada) */
 .caja32{
-	margin:2%;
-	padding: 5px;
-	width: 100%;
-	border: 10px solid transparent;
-	border-image-source: url("../img/pastilla.png");
-	border-image-slice: 25;
-	text-align: justify;
+	 border: silver 27px solid;
+  border-image-source: url("../img/pastilla.png");
+  border-image-slice: 27;
+
+  padding: 10px;
+  text-align: justify;
 }
+
+/* CLASE .caja33 (Borde con imagen y grosores distintos en cada lado) */
 .caja33{
-	margin:2%;
-	padding: 5px;
-	width: 100%;
-	border: 10px solid transparent;
-	border-image-source: url("../img/ventana.png");
-	border-image-slice: 10;
-	text-align: justify;
+	border: silver 20px solid; /* Borde base gris plateado de 20px (por si falla la imagen) */
+	/* Grosor distinto para cada lado en orden agujas del reloj: Arriba (50), Derecha (80), Abajo (20), Izquierda (80) */
+	border-width: 50px 80px 20px 80px; 
+	border-image-source: url("../img/ventana.png"); /* Imagen del borde */
+	/* Corta la imagen con las mismas medidas para que no se deforme: Arriba 50, Der 80, Abajo 20, Izq 80 */
+	border-image-slice: 50 80 20 80; 
+	text-align: justify; /* Texto justificado */
 }
+
+/* CLASE .caja34 (Borde con imagen estirada) */
 .caja34{
-	margin:2%;
-	padding: 5px;
-	width: 100%;
-	border: 10px solid transparent;
-	border-image-source: url("../img/hormigas.png");
-	border-image-slice: 35;
-	text-align: justify;
+	border: silver 40px solid; /* Borde base de 40px de grosor */
+	border-image-source: url("../img/hormigas.png"); /* Imagen del borde */
+	border-image-slice: 70; /* Corta la imagen a 70px de cada borde */
+	border-image-repeat: stretch; /* Estira los lados de la imagen para cubrir todo el borde (otros valores: repeat, round) */
+	padding: 5px; /* Relleno interior de 5px */
+	text-align: justify; /* Texto justificado */
 }
+

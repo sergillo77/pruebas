@@ -1,0 +1,37 @@
+*{
+	box-sizing: border-box;
+	margin: 0;
+}
+
+body{
+	width: 80%;
+	margin: 0 auto;
+	background-color: lightblue;
+}
+
+.contenedor{
+	display: flex;
+	flex-direction: row;
+	justify-content: left;
+	align-items: center;	
+	height: 50vh;
+	width: 100%;
+}
+
+.item{
+	border: 2px solid red;
+	background-color: cyan;
+	margin: 10px;
+	padding: 10px;
+	text-align: center;
+
+}
+
+.izq{
+	display: flex;
+	flex-direction: row;
+}
+
+.item3{
+	align-self: flex-end;
+}

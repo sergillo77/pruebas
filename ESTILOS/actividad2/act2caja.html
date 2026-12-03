@@ -1,55 +1,99 @@
+<!-- DOCTYPE: Indica al navegador que este documento usa el estándar HTML5 -->
 <!DOCTYPE html>
+<!-- Etiqueta raíz: Todo el contenido de la página web va dentro de <html> y </html> -->
 <html>
+
+<!-- HEAD (Cabecera): Información técnica y configuración para el navegador (NO se ve en la página) -->
 <head>
+	<!-- Codificación de caracteres UTF-8: Permite mostrar tildes, la ñ y símbolos raros sin errores -->
 	<meta charset="utf-8">
+	
+	<!-- Título de la página: Es el texto que aparece en la pestaña del navegador -->
  	<title>Páginas web HTML y hojas de estilo CSS-Cajas bordes</title>
+ 	
+ 	<!-- Viewport: Hace que la web se adapte bien a pantallas de móviles y tablets (diseño responsive) -->
   	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  	
+  	<!-- Descripción: Resumen de la página (lo usan buscadores como Google) -->
   	<meta name="description" content="Ejercicio de Bartolomé Sintes Marco. www.mclibre.org">
+  	
+  	<!-- Enlace al CSS: Conecta este HTML con tu archivo de estilos externo -->
   	<link rel="stylesheet" href="css/estilosEj2.css" title="Color">
 </head>
+
+<!-- BODY (Cuerpo): Todo lo que pongas aquí dentro SÍ es visible en la pantalla -->
 <body>
+
+	<!-- DIV (Contenedor en bloque): Crea la primera caja grande y le aplica los estilos de .caja1 -->
 	<div class="caja1">
-<p><span class="blanco">El modelo de Cajas:</span> es uno de los elementos básicos de CSS y por lo tanto su correcta interpretación resulta fundamental a la hora de lograr los resultados deseados en un diseño, por más simple que éste resulte.</p>
+		
+		<!-- P (Párrafo): Bloque de texto -->
+		<!-- SPAN: Contenedor en línea (no salta de línea). Sirve para dar estilo (clase .blanco) solo a unas palabras -->
+		<p><span class="blanco">El modelo de Cajas:</span> es uno de los elementos básicos de CSS y por lo tanto su correcta interpretación resulta fundamental a la hora de lograr los resultados deseados en un diseño, por más simple que éste resulte.</p>
 
-<p>
-<br><br><span class="blanco">Margen</span>Todo elemento tiene cuatro lados: derecho, izquierdo, superior e inferior. La propiedad margin hace referencia a la distancia desde cada lado respecto al elemento colindante, o respecto a los bordes del documento. 
-</div>
-</p>
-<div class=caja2>
-<p>
-<span class="blanco">Bordes con esquinas redondeados</span>En este apartado vamos a explicar cómo realizar bordes redondeados con CSS3.Tenemos la propiedad border-radius, que permite definir bordes redondeados en las esquinas, especificando las medidas del radio que deben darse a la curva de las esquinas..<br><br>El atributo <span class="blanco">box-shadow</span> se emplea para crear sombra a los elementos. Este requiere varios valores para especificar las características de la sombra, como difuminado, separación de la sombra y la propia caja o color. La sintaxis es:
-
-<div class="caja12"><pre>box-shadow: &lt;horizontal&gt; &lt;vertical&gt; &lt;difuminado> &lt;color&gt;	</pre></div>
-</p>
-</div>
-<div class="caja3">
-<p>
-	<div class="caja31">
-Las imágenes de bordes permiten utilizar imágenes en los bordes de los elementos. Las imágenes de bordes se introdujeron en CSS 3 y permiten ir más allá de los estilos clásicos de bordes.
-</div>
-</p>
-<p>
-	<div class="caja32">
-Las imágenes de bordes permiten utilizar imágenes en los bordes de los elementos. Las imágenes de bordes se introdujeron en CSS 3 y permiten ir más allá de los estilos clásicos de bordes.
-</div>
-</p>
-<p>
-	<div class="caja33">
-Cada uno de lo ocho trozos (descartando el trozo central) se utiliza en cada una de las ocho zonas correspondientes del borde. C
-</p>
-<p>Como en otras propiedades en las que se pueden escribir de uno a cuatro valores:
-- Si sólo se escribe un valor, este se aplica a los cuatro lados <br>
-- Si se escriben dos valores, el primero se aplica arriba y abajo y el segundo a derecha e izquierda <br>
-- Si se escriben tres valores, el primero se aplica arriba, el segundo a derecha e izquierda y el tercero abajo<br>
-- Si se escriben cuatro valores, el primero se aplica arriba, el segundo a la derecha, el tercero abajo y el cuarto a la izquierda<br>
-- fill:este valor hace que la parte central de la imagen se utilice para rellenar el elemento.
-</div>
-</p>
-<p>
-	<div class="caja34">
-border-image-repeat: Permite indicar si se desea que se repita la imágen del borde haciendo un mosaico (valor repeat), que se estire (valor stretch) o que se redondee (valor round).
+		<p>
+			<!-- BR (Break): Salto de línea forzado. Poner dos seguidos deja una línea en blanco -->
+			<br><br><span class="blanco">Margen</span>Todo elemento tiene cuatro lados: derecho, izquierdo, superior e inferior. La propiedad margin hace referencia a la distancia desde cada lado respecto al elemento colindante, o respecto a los bordes del documento. 
 	</div>
-</p>
-</div>
-</body>
-</html>
+	<!-- ¡OJO! ERROR DE EXAMEN AQUÍ ARRIBA: Se ha cerrado el </div> antes que el </p>. El orden correcto debe ser siempre cerrar primero lo último que abriste: </p> y luego </div> -->
+	</p>
+
+	<!-- Segunda caja principal -->
+	<div class="caja2">
+		<p>
+			<span class="blanco">Bordes con esquinas redondeados</span>En este apartado vamos a explicar cómo realizar bordes redondeados con CSS3.Tenemos la propiedad border-radius, que permite definir bordes redondeados en las esquinas, especificando las medidas del radio que deben darse a la curva de las esquinas..<br><br>El atributo <span class="blanco">box-shadow</span> se emplea para crear sombra a los elementos. Este requiere varios valores para especificar las características de la sombra, como difuminado, separación de la sombra y la propia caja o color. La sintaxis es:
+
+			<!-- ¡OJO! ERROR DE EXAMEN: No se puede meter un <div> dentro de un <p>. El navegador cerrará el párrafo automáticamente antes del div -->
+			<div class="caja12">
+				<!-- PRE (Texto preformateado): Respeta todos los espacios y tabulaciones exactos y usa letra tipo máquina de escribir -->
+				<!-- &lt; y &gt; son ENTIDADES HTML: Sirven para escribir los símbolos < y > en el texto sin que el navegador crea que son etiquetas HTML -->
+				<pre>box-shadow: &lt;horizontal&gt; &lt;vertical&gt; &lt;difuminado> &lt;color&gt;	</pre>
+			</div>
+		</p>
+	</div>
+
+	<!-- Tercera caja principal (la que estaba posicionada arriba a la derecha en el CSS) -->
+	<div class="caja3">
+		
+		<!-- Subcaja 3.1 -->
+		<p>
+			<div class="caja31">
+				Las imágenes de bordes permiten utilizar imágenes en los bordes de los elementos. Las imágenes de bordes se introdujeron en CSS 3 y permiten ir más allá de los estilos clásicos de bordes.
+			</div>
+		</p>
+
+		<!-- Subcaja 3.2 -->
+		<p>
+			<div class="caja32">
+				Las imágenes de bordes permiten utilizar imágenes en los bordes de los elementos. Las imágenes de bordes se introdujeron en CSS 3 y permiten ir más allá de los estilos clásicos de bordes.
+			</div>
+		</p>
+
+		<!-- Subcaja 3.3 -->
+		<p>
+		<br>
+			<div class="caja33">
+				Cada uno de lo ocho trozos (descartando el trozo central) se utiliza en cada una de las ocho zonas correspondientes del borde. C
+		</p>
+		<p>Como en otras propiedades en las que se pueden escribir de uno a cuatro valores:
+			- Si sólo se escribe un valor, este se aplica a los cuatro lados <br>
+			- Si se escriben dos valores, el primero se aplica arriba y abajo y el segundo a derecha e izquierda <br>
+			- Si se escriben tres valores, el primero se aplica arriba, el segundo a derecha e izquierda y el tercero abajo<br>
+			- Si se escriben cuatro valores, el primero se aplica arriba, el segundo a la derecha, el tercero abajo y el cuarto a la izquierda<br>
+			- fill:este valor hace que la parte central de la imagen se utilice para rellenar el elemento.
+			</div> <!-- Aquí se cierra el div .caja33 después de varios párrafos -->
+		</p>
+
+		<!-- Subcaja 3.4 -->
+		<p>
+			<br>
+			<div class="caja34">
+				<!-- Aquí se usa <div> en vez de <span> para .blanco: al ser un div (bloque), fuerza un salto de línea después de "border-image-repeat:" -->
+				<div class="blanco">border-image-repeat:</div> Permite indicar si se desea que se repita la imágen del borde haciendo un mosaico (valor repeat), que se estire (valor stretch) o que se redondee (valor round).
+			</div>
+		</p>
+
+	</div> <!-- Cierre de .caja3 -->
+
+</body> <!-- Fin del contenido visible -->
+</html> <!-- Fin del documento HTML -->

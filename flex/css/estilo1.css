@@ -1,0 +1,227 @@
+*{
+	margin: 0;
+	padding: 0px;
+	box-sizing: border-box;
+}
+header{
+	display: flex;
+	background-color: #020c1b;
+	border-bottom: 3px solid #64ffda;
+	padding: 2px 50px;
+	justify-content: space-between;
+	align-items: center;
+
+}
+
+header .logo h1{
+	color: skyblue;
+	padding: 20px 50px;
+}
+
+header nav ul{
+	list-style: none;
+	display: flex;
+	gap: 20px;
+}
+
+header nav a{
+	text-decoration: none;
+	color: white;
+	font-weight: bold;
+	transition: color 1s;
+}
+
+section{
+background-color: #112240;
+    padding: 60px 10%;
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-between;
+    gap: 50px; 
+}
+
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);s
+}
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    background-color: #112240;
+    padding: 60px 10%;
+}
+
+/* Estilos del Formulario */
+.formulario-registro {
+    background-color: #ffffff;
+    color: #0a192f; /* Texto oscuro para contraste sobre fondo blanco */
+    width: 350px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.formulario-registro h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+}
+
+.formulario-registro label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+}
+
+.formulario-registro input[type="email"],
+.formulario-registro input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.checkbox-grupo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.checkbox-grupo label {
+    margin-bottom: 0;
+    font-weight: normal;
+}
+
+.btn-registro {
+    background-color: #d63384;
+    width: 100%;
+    padding: 12px;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-registro:hover {
+    background-color: #a82063;
+}
+
+/* Estilos del Texto Hero */
+.texto-hero {
+    flex: 1;
+}
+
+.texto-hero h2 {
+    font-size: 3rem;
+    color: #ccd6f6;
+    margin-bottom: 20px;
+}
+
+.texto-hero p {
+    font-size: 1.2rem;
+    color: #8892b0;
+    line-height: 1.5;
+}
+
+.galeria {
+    padding: 50px 10%;
+}
+
+.galeria h2 {
+    text-align: left; /* En la captura aparece alineado a la izquierda junto al borde, si el profesor exige centrado usa text-align: center; */
+    margin-bottom: 40px;
+    border-left: 5px solid #64ffda;
+    padding-left: 15px;
+    padding-bottom: 15px;
+}
+
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 25px;
+}
+
+/* Estilo de las Tarjetas */
+.card {
+    border: 1px solid #233554;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #112240;
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    border-color: #64ffda;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-info {
+    padding: 20px;
+}
+
+.card h3 {
+    margin-bottom: 5px;
+    color: #e6f1ff;
+}
+
+.card .genero {
+    font-size: 0.9rem;
+    color: #8892b0;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.boton-trailer {
+    background-color: transparent;
+    color: #64ffda;
+    border: 1px solid #64ffda;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.boton-trailer:hover {
+    background-color: rgba(100, 255, 218, 0.1);
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 80px;
+    background-color: #020c1b;
+    margin-top: 50px;
+    font-size: 0.9rem;
+    gap: 5px;
+}
+
+footer a {
+    color: #64ffda;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

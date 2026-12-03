@@ -1,21 +1,21 @@
+
 *{
-	box-sizing: border-box;
-	/*padding: 0;
-	margin: 0 ;*/
-}
-body{
-	margin: 0 auto;
-	width: 80%;
-	text-align: justify;
-	background-color: lightyellow;
+box-sizing: border-box;
 }
 
+
+body{
+background-color: lightyellow;
+margin: 0 auto;
+max-width: 1100px;
+}
 
 
 
 header h1{
-	color:blue;font-family: Audiowide;
-	text-align: center;
+color: blue;
+text-align: center;
+font-family: Audiowide;
 }
 
 ul {
@@ -23,7 +23,7 @@ ul {
   margin: 0;
   padding: 0;
   overflow: hidden;
-  background-color: lightpink;
+  background-color:pink;
 }
 
 ul li {
@@ -42,8 +42,47 @@ ul li a:hover {
   background-color: white;
   color: red;
 }
+
 #destacado{
-	border: 2px dashed orange;
-	padding: 4px;
+background-color: #ffffb2;
+border: 2px dashed orange;
+padding: 4px;
 }
 
+.caja{
+color: green;
+    float: left;
+    margin:2%;
+    padding: 20px;
+    width: 20%;
+    text-align: justify;
+    border: 3px solid blue;
+ 
+}
+
+.caja2{
+color: green;
+    float: left;
+    margin:1%;
+    padding: 25px;
+    width: 20%;
+    text-align: justify;
+    border: 3px solid blue;
+}
+
+footer{
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
+
+.derecha{
+float: right;
+width: 20%;
+}
+
+.izquierda{
+float: left;
+width: 20%;
+
+}

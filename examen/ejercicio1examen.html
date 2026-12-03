@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+</head>
+<body>
+<h1>Club Senderista Sierra Norte</h1>
+
+
+    <nav>
+      <ul>
+        <li><a href="#Proximas Rutas">Rutas</a></li>
+        <li><a href="#Calendario">Calendario</a></li>
+        <li><a href="#Inscripcion">Inscripción</a></li>
+      </ul>
+    </nav>
+  
+<h2>Próximas rutas</h2>
+
+<blockquote><img src="./img/montana.svg" alt="Imagen" with="200" height="300"></blockquote>
+<br>
+
+
+	<li>Paisaje de la Sierra Norte
+    		<ol type="1">
+    			<li> Ruta del Cares
+    				 <ul style="list-style-typr:square;">
+    					<li>Hora de salida: 8:00</li>
+    					<li>Material: botas de montaña y agua</li>
+    				</ol></ul>
+    			</li>
+    			<ol type="">
+    			<li> La Pedriza</li>
+    			<li> Camino Schmid</li>
+    		</ol>
+    	</li>
+	
+Más información sobre este deporte en <a href="https://es.wikipedia.org/wiki/Senderismo" target="_blank"> Wikipedia </a>
+
+<h2>Calendario de salidas</h2>
+
+<!-- Tabla de 4x3-->
+	<table border="2">
+		<caption>Salidas del próximo trimestre</caption>
+		<tr>
+			<th colspan="1">Ruta</th>
+
+			<th>Dificultad</th>
+			<th>Fecha</th>
+			<th>Distancia (Km)</th>
+		</tr>
+		<tr>
+
+			<td>Ruta del Cares</td>
+			<td>Media</td>
+			<td>12/12/2026</td>
+			<td>24</td>
+		</tr>
+		<tr>
+			
+			<td>La Pedriza</td>
+			<td>Alta</td>
+			<td>09/01/2027</td>
+			<td>10</td>
+
+		</tr>
+		
+		<tr>
+			<td>Camino Schmid</td>
+			<td>Baja</td>
+			<td>23/01/2027</td>
+			<td>8</td>
+		</tr>
+		<tr>
+
+			<td colspan="3">Total de Kilómetros</td>
+			<td>42</td>
+		</tr>
+		</table>
+	
+<h2>Inscripción</h2>
+
+ <form action="" method="get">
+        
+        <!-- Formulario de registros de datos -->
+     
+            <legend>Datos de inscripción</legend>
+            <p>
+                <label for="nombre">Nombre: </label>
+                <input type="text" id="txtNombre" name="txtNombre" required autofocus>
+            </p>
+            <p>
+                <label for="email">Correo electrónico: </label>
+                <input type="email" id="txtEmail" name="txtEmail" required>
+            </p>
+            <p>
+               <p>
+                <label for="sRuta">Ruta elegida: </label>
+                <select id="sRuta" name="ruta">
+                    <option value="RC">Ruta del Cares</option>
+                    <option value="LA">La Pedriza</option>
+                    <option value="CS">Camino Schimid</option>
+                    <option value="RC" selected>Ruta del Cares</option>
+                </select>
+            </p>
+
+   
+     Nivel:
+                <input type="radio" id="visa" name="optNivel" value="P">
+                <label for="visa">Principiante</label>
+                <input type="radio" id="amex" name="optNivel" value="I">
+                <label for="amex">Intermedio</label>
+                <input type="radio" id="mastercard" name="optNivel" value="E">
+                <label for="mastercard">Experto</p>
+	
+
+	Material que necesita:
+                <input type="checkbox" id="Bastones" name="material_bastones" value="1" checked>
+                <label for="cine">Bastones</label>
+                <input type="checkbox" id="deporte" name="material_frontal" value="1">
+                <label for="deporte">Frontal</label>
+            </label>
+        </p>
+
+
+    
+    	<p>
+                <label for="nombre">Comentarios: </label>
+                <br>
+                <input type="text" id="txtComentarios" name="txtComentarios" required autofocus>
+            </p>
+            <input type="checkbox" id="Acepto las condiciones" name="acepto_condiciones" value="1" checked>
+                <label for="cine">Acepto las condiciones</label>
+
+            <br>
+        <!-- Botones de acción -->
+       <br>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Borrar">
+        <br>
+        <br>
+        2026 Club Senderista Sierra Norte <a href="mailto:info@clubsenderista.es" target="_blank"> info@clubsenderista.es </a>
+</form>
+</ol>
+</li>
+
+
+</body>
+</html>
